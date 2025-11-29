@@ -1,0 +1,7 @@
+{
+  "name": "智能天气助手",
+  "description": "基于Gemini AI和Google搜索的实时天气查询应用，支持多日预报与历史记录。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
